@@ -1,8 +1,8 @@
 class Beam < Formula
   desc "Directory jumper for the Fish shell with a Ratatui database editor"
   homepage "https://github.com/eqms/beam"
-  url "https://github.com/eqms/beam/archive/refs/tags/v1.0.3.tar.gz"
-  sha256 "65bf67a5ef06462d5ff7ed2d78af3f3f7685990c835e168d0f792270f3e3c6a3"
+  url "https://github.com/eqms/beam/archive/refs/tags/v1.0.4.tar.gz"
+  sha256 "9fc220eaa170ed7d38eadd60706478d919e2d297367a68d69c90c316bd927f80"
   license "MIT"
   head "https://github.com/eqms/beam.git", branch: "main"
 
