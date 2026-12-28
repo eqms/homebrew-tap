@@ -1,8 +1,8 @@
 class Actop < Formula
   desc "Top-like terminal UI for Apple containers (like ctop)"
   homepage "https://github.com/eqms/actop"
-  url "https://github.com/eqms/actop/archive/refs/tags/v0.9.0.tar.gz"
-  sha256 "a4dfdafb483936ca837ee6b89bc77b729a56d36a11a232cf71415ed4cb45a6cd"
+  url "https://github.com/eqms/actop/archive/refs/tags/v0.10.0.tar.gz"
+  sha256 "4424bc685d9926c0149a16986772f865b68455c73c458505e3ffd94d7a88c7f3"
   license "MIT"
   head "https://github.com/eqms/actop.git", branch: "main"
 
